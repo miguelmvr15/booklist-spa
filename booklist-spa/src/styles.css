@@ -1,0 +1,141 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #eef2f7;
+  color: #1f2937;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+span,
+label,
+a,
+strong {
+  color: inherit;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+button {
+  background: #4f46e5;
+  border: none;
+  color: white;
+  padding: 9px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  font-weight: 600;
+}
+
+button:hover {
+  background: #4338ca;
+  transform: translateY(-1px);
+}
+
+input,
+textarea,
+select {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #d6dbe4;
+  font-family: inherit;
+  color: #111827;
+  background: #ffffff;
+  transition: all 0.25s ease;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: #818cf8;
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.12);
+}
+
+.router-link-active {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+}
+
+.portada {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 12px;
+}
+
+.favorito {
+  font-size: 22px;
+  cursor: pointer;
+  float: right;
+}
+
+/* MODO OSCURO */
+
+body.dark-mode {
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+body.dark-mode input,
+body.dark-mode textarea,
+body.dark-mode select {
+  background: #1e293b;
+  color: #f8fafc;
+  border: 1px solid #475569;
+}
+
+body.dark-mode input::placeholder,
+body.dark-mode textarea::placeholder {
+  color: #cbd5e1;
+}
+
+body.dark-mode .card,
+body.dark-mode .contenedor,
+body.dark-mode .sinopsis-box,
+body.dark-mode .pdf-box,
+body.dark-mode .form,
+body.dark-mode .buscador,
+body.dark-mode .no-encontrado,
+body.dark-mode .contador,
+body.dark-mode .stat,
+body.dark-mode .feature {
+  background: #1e293b !important;
+  color: #f8fafc !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+body.dark-mode .card p,
+body.dark-mode .card h2,
+body.dark-mode .autor,
+body.dark-mode .anio,
+body.dark-mode .sinopsis-box p,
+body.dark-mode .pdf-box p,
+body.dark-mode .detalle-libro,
+body.dark-mode .info-section,
+body.dark-mode .mensaje,
+body.dark-mode .descripcion {
+  color: #f8fafc !important;
+}
+
+body.dark-mode .categoria {
+  background: #334155;
+  color: #93c5fd !important;
+}
+
+body.dark-mode .detalle-link,
+body.dark-mode .abrir-pdf,
+body.dark-mode .volver,
+body.dark-mode .volver-secundario,
+body.dark-mode a {
+  color: #a5b4fc;
+}
